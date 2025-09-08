@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "358454493607",
+    "project_id": "neet-pg-prep1",
+    "storage_bucket": "neet-pg-prep1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358454493607:android:05cd404ae6ab035ca7f682",
+        "android_client_info": {
+          "package_name": "com.example.neet_pg_prep"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "358454493607-eh7r7tf4rfbci5lbmu7dhb4e9q8r3kcn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.neet_pg_prep",
+            "certificate_hash": "4ac1fe75e0504bb483bcc8689013c06e3a6b14b6"
+          }
+        },
+        {
+          "client_id": "358454493607-0h63d5l10stao0707clmsplrl1e98qg7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkNpLvT3faFgarRUed88c6FsRBqlMYVqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "358454493607-0h63d5l10stao0707clmsplrl1e98qg7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "358454493607-dsfnemb17v4l2n8rb8cqr0tf1a7sj3gb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.neetPgPrep1"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358454493607:android:23a8a19e9e5b7998a7f682",
+        "android_client_info": {
+          "package_name": "com.example.neet_pg_prep1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "358454493607-0h63d5l10stao0707clmsplrl1e98qg7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkNpLvT3faFgarRUed88c6FsRBqlMYVqE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "358454493607-0h63d5l10stao0707clmsplrl1e98qg7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "358454493607-dsfnemb17v4l2n8rb8cqr0tf1a7sj3gb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.neetPgPrep1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
